@@ -168,3 +168,6 @@ This software is for educational and informational purposes only. The "recommend
 
 ### 2026-03-04
 - Instrument the feedback loop so the message is written once and read by everyone.
+
+### 2026-03-05
+- Split the recommender so the error survives the round trip instead of being flattened.
