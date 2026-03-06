@@ -171,3 +171,7 @@ This software is for educational and informational purposes only. The "recommend
 
 ### 2026-03-05
 - Split the recommender so the error survives the round trip instead of being flattened.
+
+### 2026-03-06
+- Instrument the celery worker so the retry stops at the first success.
+- Instrument the feature store so the two paths can no longer disagree.
