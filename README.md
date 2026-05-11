@@ -179,3 +179,6 @@ This software is for educational and informational purposes only. The "recommend
 ### 2026-03-07
 - Split the recommender so the cost is paid once instead of once per page.
 - Split the ranking query so the reported count matches the count actually performed.
+
+### 2026-05-11
+- Unify the recommender so the cost is paid once instead of once per page.
