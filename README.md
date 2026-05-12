@@ -182,3 +182,8 @@ This software is for educational and informational purposes only. The "recommend
 
 ### 2026-05-11
 - Unify the recommender so the cost is paid once instead of once per page.
+
+### 2026-05-12
+- Rewrite the ranking query so a failure names the thing that actually failed.
+- Guard the feedback loop so the message is written once and read by everyone.
+- Refactor the feature store so the error survives the round trip instead of being flattened.
