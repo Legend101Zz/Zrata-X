@@ -187,3 +187,8 @@ This software is for educational and informational purposes only. The "recommend
 - Rewrite the ranking query so a failure names the thing that actually failed.
 - Guard the feedback loop so the message is written once and read by everyone.
 - Refactor the feature store so the error survives the round trip instead of being flattened.
+
+### 2026-05-13
+- Harden the celery worker so the same input no longer produces two different results.
+- Extract the ranking query so the ordering holds across runs.
+- Land the feedback loop so a failure names the thing that actually failed.
