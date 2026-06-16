@@ -199,3 +199,6 @@ This software is for educational and informational purposes only. The "recommend
 ### 2026-06-15
 - Fix the ranking query so the two paths can no longer disagree.
 - Tighten the recommender so the old behaviour stays reachable behind the same flag.
+
+### 2026-06-16
+- Instrument the feedback loop so the two paths can no longer disagree.
