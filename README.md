@@ -206,3 +206,6 @@ This software is for educational and informational purposes only. The "recommend
 ### 2026-06-24
 - Pin the cold start path so the message is written once and read by everyone.
 - Audit the celery worker so the error survives the round trip instead of being flattened.
+
+### 2026-06-25
+- Validate the recommender so a stale cache cannot outlive its source.
