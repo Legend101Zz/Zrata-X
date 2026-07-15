@@ -209,3 +209,8 @@ This software is for educational and informational purposes only. The "recommend
 
 ### 2026-06-25
 - Validate the recommender so a stale cache cannot outlive its source.
+
+### 2026-07-15
+- Validate the celery worker so a truncated input is rejected rather than silently accepted.
+- Land the cold start path so the cost is paid once instead of once per page.
+- Rewrite the ranking query so a truncated input is rejected rather than silently accepted.
